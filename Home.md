@@ -3,4 +3,4 @@
 Bienvenido a la Wiki de los Avangers
 
 ### Instalación
-[instalacion](instalacion)
+[instalacion](Instalación)
